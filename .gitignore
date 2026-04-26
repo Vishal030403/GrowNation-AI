@@ -1,0 +1,49 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Frontend build / deps
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+
+# Python backend artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment files (keep examples)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+!.env.example
+
+# Firebase / cloud secrets
+backend/firebase-service-account.json
+**/firebase-service-account*.json
+
+# Local databases / misc temp
+*.sqlite3
+*.db
+tmp/
+temp/
